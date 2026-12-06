@@ -5,7 +5,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ruilin212-181717?logo=github)](https://github.com/ruilin212)
 [![X](https://img.shields.io/badge/X-@skyxxzam-000000?logo=x)](https://x.com/skyxxzam)
 [![Email](https://img.shields.io/badge/Email-skyxxzam@gmail.com-EA4335?logo=gmail)](mailto:skyxxzam@gmail.com)
-[![Grok Builders](https://img.shields.io/badge/Grok_Builders-Applicant-000000?logo=x)](https://grok.com/builders)
 
 ## 🛠️ 我的项目
 
