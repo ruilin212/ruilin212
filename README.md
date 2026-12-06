@@ -1,4 +1,4 @@
-# Hi, I'm Xiang Yuan 👋
+# Hi, I'm Terry 👋
 
 > 在做一些小工具，边做边学。
 
@@ -29,7 +29,7 @@
 
 ## 📊 GitHub 数据
 
-![Xiang Yuan's GitHub stats](https://github-readme-stats.vercel.app/api?username=ruilin212&show_icons=true&theme=default)
+![Terry's GitHub stats](https://github-readme-stats.vercel.app/api?username=ruilin212&show_icons=true&theme=default)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ruilin212&layout=compact&theme=default)
 
 ## 📫 联系我
